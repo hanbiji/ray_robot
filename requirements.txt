@@ -1,0 +1,6 @@
+SpeechRecognition
+pyaudio
+openai
+gTTS
+pyttsx3
+# picamera[array] # 注释掉，因为它需要真实的树莓派硬件环境才能安装
